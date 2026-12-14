@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños, Nohemy! 🎁</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuentes estilo manuscrito y clásico -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka+One&family=Lora:ital,wght@0,400;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="confetti-canvas"></canvas>
+
+    <main class="main-wrapper">
+        <!-- PANTALLA 1: Mensaje + Regalo Grande + Botón -->
+        <section id="pantalla-regalo" class="regalo-container">
+            <h1 class="titulo-inicio">¡Este es mi regalo! ✨</h1>
+            
+            <!-- Regalo grande hecho con CSS -->
+            <div class="regalo-box" id="caja-regalo">
+                <div class="tapa">
+                    <div class="lazo-izq"></div>
+                    <div class="lazo-der"></div>
+                </div>
+                <div class="cuerpo">
+                    <div class="cinta-vertical"></div>
+                    <div class="cinta-horizontal"></div>
+                </div>
+            </div>
+
+            <button id="btn-abrir" class="btn-abrir">🎁 Abrir mi regalo</button>
+        </section>
+
+        <!-- PANTALLA 2: Carta con borde quemado y 2 fotos (oculta al inicio) -->
+        <section id="carta-pergamino" class="pergamino hidden">
+            <div class="contenido-carta">
+                <h2>Para la meja, Nohe </h2>
+                
+                <p>
+                    ¡Feliz cumple loca! Hoy es un día especial para ti y pa los tuyos hoy celebras 15 años de una persona que lloro mucho, que paso por mucho,
+                    que rio mucho y que a disfrutado mucho con sus seres queridos.
+                    <br><br>
+                    Hoy hace 15 años nacio una persona que hasta hoy ha sido muy querida y mas por mí a pesar de todo lo que hemos pasado
+                    o me has hecho pasar puedo decir con certeza que te tengo el mismo cariño de hace 4 años.
+                    <br><br>
+                    Cada experiencia, cada risa, cada lagrima ha sido de mucho aprendizaje para mi, gracias por todo lo que hemos pasado 
+                    y por los ultimos acontecimientos que pasaron que a pesar de que tuviste un total lavado mental creyendo que la gente
+                    solo sirve para ser usada y manipulada, de esto tambien aprendi.
+                    <br><br>
+                    De corazon te pido que no vuelvas a hacer eso, a pesar de que me enseñaste muchas cosas esta experiencia me dejo muy mal.
+                    <br><br>
+                    Eres una muy bonita persona pero te has dejado influenciar de cosas que no te convenian, como siempre te dicen tus papás agarrate de
+                    la mano de Dios tu sabes que él es el unico que no te falla.
+                    <br><br>
+                    Eclesiastes 12:1 Acuérdate de tu Creador en los días de tu juventud, antes que vengan los días malos, y lleguen los años de los cuales digas: No tengo en ellos contentamiento;
+                    <br><br>
+                    Te quiero mucho loca
+                </p>
+
+                <p class="firma">Con todo mi cariño,<br>Ema 💕</p>
+
+                <!-- Sección de las 2 fotos al final de la carta -->
+                <div class="galeria-fotos">
+                    <div class="polaroid foto-1">
+                        <!-- CAMBIA 'foto1.jpg' POR EL NOMBRE DE TU PRIMERA IMAGEN -->
+                        <img src="img/foto1.jpg" alt="Recuerdo 1 con Nohemy" onerror="this.src='https://via.placeholder.com/250x250/f3d5b5/5c3a21?text=Pon+aqui+tu+Foto+1'">
+                        <span>Los 4 locos</span>
+                    </div>
+
+                    <div class="polaroid foto-2">
+                        <!-- CAMBIA 'foto2.jpg' POR EL NOMBRE DE TU SEGUNDA IMAGEN -->
+                        <img src="img/foto2.jpeg" alt="Recuerdo 2 con Nohemy" onerror="this.src='https://via.placeholder.com/250x250/f3d5b5/5c3a21?text=Pon+aqui+tu+Foto+2'">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <audio id="musica-cumple" src="Img/musica.mp3" loop preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
